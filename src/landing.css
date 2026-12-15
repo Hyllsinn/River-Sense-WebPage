@@ -537,9 +537,16 @@
 .rs-legal-page h1 {
   font-size: clamp(2rem, 5vw, 3.1rem);
 }
-.rs-legal-page .rs-legal-status {
-  color: var(--rs-accent);
-  font-size: 0.9rem;
+.rs-legal-section h2 {
+  margin-top: 2rem;
+  font-size: clamp(1.4rem, 3.5vw, 1.9rem);
+}
+.rs-legal-section h3 {
+  margin-top: 1.25rem;
+  font-size: 1.1rem;
+}
+.rs-legal-section p {
+  line-height: 1.6;
 }
 @media (max-width: 767px) {
   .rs-site {

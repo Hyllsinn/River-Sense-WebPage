@@ -1,0 +1,481 @@
+[
+  {
+    "title": "À propos",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "River’Sense aide les pêcheurs à préparer leurs sorties en rivière. L’application réunit les prévisions météo, les niveaux et débits disponibles, une estimation de la température de l’eau et un indice d’activité par espèce. Chacun peut aussi tenir un carnet de prises sur son téléphone."
+      },
+      {
+        "heading": false,
+        "text": "River’Sense s’adresse aux pêcheurs de 13 ans et plus."
+      }
+    ]
+  },
+  {
+    "title": "Calcul de l’activité",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "L’indice combine les rythmes de chaque espèce, les cycles du soleil et de la lune, la température estimée de l’eau, les conditions de la rivière et la météo disponible. Exprimé sur une échelle de 0 à 100, il sert à comparer les périodes d’activité estimée. Un indice de 80 ne correspond pas à 80 % de chances de capture."
+      }
+    ]
+  },
+  {
+    "title": "Reconnaissance des poissons",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "Dans l’application mobile, River’Sense analyse la photo sur votre téléphone et propose des espèces à confirmer. Cette aide est ouverte à tous et fonctionne sans connexion. Vous pouvez toujours choisir l’espèce dans la liste du carnet."
+      },
+      {
+        "heading": false,
+        "text": "La reconnaissance des poissons de River’Sense est une aide, pas une certitude. Elle s’améliorera à chaque nouvelle version. Elle peut se tromper, en particulier entre espèces qui se ressemblent (chevesne et gardon, sandre et perche, truite fario et truite arc-en-ciel), sur des photos sombres ou floues, ou quand le poisson est en partie caché. Vérifiez toujours l’espèce avant d’enregistrer votre prise, notamment au regard des tailles légales et des espèces protégées."
+      }
+    ]
+  },
+  {
+    "title": "Vos photos de prises",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "Après l’enregistrement d’une prise photographiée, si vous n’avez pas encore répondu, River’Sense vous propose de partager vos photos de prises pour créer la reconnaissance des poissons. C’est facultatif : sans votre accord, le carnet fonctionne normalement et rien n’est envoyé."
+      },
+      {
+        "heading": false,
+        "text": "Seules les photos prises avec l’appareil photo de l’application peuvent être partagées. Chaque photo est envoyée réduite, sans position ni informations de l’appareil, avec l’espèce enregistrée et le jour de la prise. Toutes les photos ne sont pas forcément conservées."
+      },
+      {
+        "heading": false,
+        "text": "Chaque photo conservée est vérifiée par River’Sense. Elle n’est jamais publiée, affichée ni vendue. Une photo non vérifiée est supprimée au bout de 14 jours, une photo refusée aussitôt, une photo validée au plus tard 2 ans après sa validation."
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez arrêter le partage à tout moment dans Paramètres › Autorisations et consentements : les photos envoyées depuis ce téléphone sont alors supprimées. Les règles complètes figurent dans la licence de contribution et la confidentialité ci-dessous."
+      }
+    ]
+  },
+  {
+    "title": "Fishy",
+    "blocks": [
+      {
+        "heading": true,
+        "text": "Le service"
+      },
+      {
+        "heading": false,
+        "text": "Fishy montre les prises que les pêcheurs choisissent de publier depuis leur carnet. Une publication est visible par tous pendant 24 heures, puis supprimée des serveurs de River’Sense. Sans compte, ni nom, ni pseudo : la seule interaction est le « Fishy », un « j’aime » anonyme."
+      },
+      {
+        "heading": true,
+        "text": "Ce qui est publié"
+      },
+      {
+        "heading": false,
+        "text": "La photo réduite (sans position ni informations de l’appareil), l’espèce, la taille, la rivière et la commune les plus proches du lieu de la prise, et l’heure de la prise. Les abonnés Premium voient aussi les conditions au moment de la photo (température de l’eau, débit, turbidité, météo). Le lieu exact de la prise n’est jamais publié."
+      },
+      {
+        "heading": true,
+        "text": "Vos engagements"
+      },
+      {
+        "heading": false,
+        "text": "Vous êtes seul responsable des photos que vous publiez. Vous garantissez en être l’auteur ou avoir le droit de les diffuser, avoir l’accord des personnes reconnaissables (et de leurs parents pour un mineur), et que la prise respecte la réglementation de la pêche. Sont interdits les contenus choquants, violents, sexuels, haineux ou sans rapport avec la pêche."
+      },
+      {
+        "heading": true,
+        "text": "Ce que vous accordez à River’Sense"
+      },
+      {
+        "heading": false,
+        "text": "Le droit d’afficher votre photo dans l’application, pendant 24 heures au plus. Aucune autre utilisation, revente ou diffusion."
+      },
+      {
+        "heading": true,
+        "text": "Limites et modération"
+      },
+      {
+        "heading": false,
+        "text": "5 publications par jour et par appareil. Chacun peut signaler une photo : elle est masquée après plusieurs signalements, puis vérifiée par River’Sense, qui peut la retirer et suspendre la publication depuis l’appareil concerné. Depuis le drapeau, vous pouvez aussi ne plus voir aucune prise d’un pêcheur ; il n’en est pas averti. Fishy peut être temporairement indisponible (affluence, maintenance)."
+      },
+      {
+        "heading": true,
+        "text": "Retrait"
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez retirer votre publication à tout moment depuis votre carnet. Pour signaler un contenu ou nous contacter : voir « Assistance » dans la confidentialité."
+      },
+      {
+        "heading": true,
+        "text": "Avant de publier sur Fishy"
+      },
+      {
+        "heading": false,
+        "text": "Votre photo est publique. Tout le monde peut la voir pendant 24 h. Même après sa suppression, quelqu’un a pu en faire une capture d’écran : River’Sense ne peut pas empêcher sa diffusion ailleurs."
+      },
+      {
+        "heading": false,
+        "text": "Ce qui est visible vous concerne. Votre visage, votre voiture, une plaque d’immatriculation, votre maison ou un paysage reconnaissable peuvent permettre de vous identifier ou de situer votre coin de pêche."
+      },
+      {
+        "heading": false,
+        "text": "Les autres personnes. Ne publiez une personne que si elle est d’accord. Pour un mineur, il faut l’accord de ses parents."
+      },
+      {
+        "heading": false,
+        "text": "La réglementation. Publiez uniquement des prises conformes (taille, période, espèce, lieu). Les prises illégales peuvent être signalées et retirées."
+      },
+      {
+        "heading": false,
+        "text": "Vos droits sur la photo. Publiez uniquement des photos que vous avez prises ou que vous avez le droit de diffuser."
+      },
+      {
+        "heading": false,
+        "text": "Contenus interdits. Contenus choquants, violents, sexuels, haineux ou sans rapport avec la pêche : ils sont retirés après signalement."
+      },
+      {
+        "heading": false,
+        "text": "Votre photo vous appartient. Vous pouvez la retirer à tout moment depuis votre carnet."
+      },
+      {
+        "heading": false,
+        "text": "Version 2026-12-01."
+      }
+    ]
+  },
+  {
+    "title": "Conditions d’utilisation",
+    "blocks": [
+      {
+        "heading": true,
+        "text": "Éditeur et assistance"
+      },
+      {
+        "heading": false,
+        "text": "River’Sense est édité par Yann Charlassier, entrepreneur individuel, sous le nom commercial River’Sense. Vous pouvez nous écrire à riversense-mobile@orange.fr ou au 24 rue du Canton, 16130 Gensac-la-Pallue, France. Notre numéro de contact est le 06 72 75 74 84."
+      },
+      {
+        "heading": true,
+        "text": "Utilisation de l’application"
+      },
+      {
+        "heading": false,
+        "text": "Une connexion Internet est nécessaire pour obtenir les données à jour. Les prévisions, estimations et identifications par photo peuvent comporter des erreurs. Avant votre sortie, vérifiez les conditions de sécurité, les arrêtés locaux, les droits d’accès et la réglementation applicable. Vérifiez l’identification d’un poisson avant toute décision sur sa remise à l’eau ou sa conservation."
+      },
+      {
+        "heading": true,
+        "text": "Offre mobile au lancement"
+      },
+      {
+        "heading": false,
+        "text": "Les achats réels et les publicités ne sont pas activés dans cette version. Le carnet de prises est ouvert à tous. Au lancement, Premium retire les publicités et donne accès à la liste par espèce et à la carte du carnet, à la météo sur l’activité des poissons, à la météo heure par heure, à la température et à la turbidité de l’eau, ainsi qu’aux filtres de Fishy et aux conditions de chaque prise publiée."
+      },
+      {
+        "heading": false,
+        "text": "Premium mensuel · 4,90 € par mois, après un mois d’essai gratuit"
+      },
+      {
+        "heading": false,
+        "text": "Premium annuel · 29,90 € par an, après un mois d’essai gratuit"
+      },
+      {
+        "heading": true,
+        "text": "Souscription et renouvellement"
+      },
+      {
+        "heading": false,
+        "text": "La souscription s’effectue par l’App Store sur iOS ou par Google Play sur Android. Le store affiche le prix et les modalités de renouvellement avant confirmation. Chaque formule commence par un mois d’essai gratuit, accordé une seule fois par compte du store. Sans résiliation au moins 24 heures avant la fin de l’essai, le premier paiement est prélevé à son terme. L’abonnement se renouvelle ensuite automatiquement jusqu’à sa résiliation."
+      },
+      {
+        "heading": true,
+        "text": "Gérer ou restaurer un abonnement"
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez gérer ou résilier l’abonnement dans les réglages d’abonnement du store utilisé lors de l’achat. La résiliation arrête les renouvellements et l’accès continue en principe jusqu’à la fin de la période déjà réglée. La désinstallation de l’application laisse l’abonnement actif. Dans River’Sense, le bouton « Restaurer mes achats » permet de retrouver un droit Premium valide avec le compte du store qui a effectué l’achat. Le carnet et les photos restent liés au stockage de l’appareil."
+      },
+      {
+        "heading": true,
+        "text": "Rétractation, remboursements et assistance"
+      },
+      {
+        "heading": false,
+        "text": "Pour une demande concernant le paiement, la résiliation ou le remboursement, utilisez les outils d’assistance du store utilisé. Pour un problème avec l’application ou l’accès Premium, contactez riversense-mobile@orange.fr. Si besoin, indiquez votre plateforme et la référence de l’achat. Les modalités du store s’appliquent dans le respect de vos droits légaux, notamment de rétractation et de garantie."
+      },
+      {
+        "heading": true,
+        "text": "Garanties et réclamations"
+      },
+      {
+        "heading": false,
+        "text": "Vous bénéficiez des garanties légales applicables, dont la garantie légale de conformité des contenus et services numériques. Pour un abonnement fourni de façon continue, elle s’applique pendant la période de fourniture contractuelle. Vous pouvez écrire à l’assistance pour demander la résolution d’un problème concernant River’Sense. Vos droits en tant que consommateur et les recours prévus par la loi s’appliquent."
+      }
+    ]
+  },
+  {
+    "title": "Confidentialité",
+    "blocks": [
+      {
+        "heading": true,
+        "text": "Responsable et contact"
+      },
+      {
+        "heading": false,
+        "text": "Yann Charlassier, entrepreneur individuel, 24 rue du Canton, 16130 Gensac-la-Pallue, France. Pour toute question ou demande relative à vos données, écrivez à riversense-mobile@orange.fr."
+      },
+      {
+        "heading": true,
+        "text": "Sur votre téléphone"
+      },
+      {
+        "heading": false,
+        "text": "River’Sense fonctionne sans compte. Vos préférences, le lieu choisi et le carnet (espèce, date, heure, taille, lieu, rivière la plus proche et note renseignés, miniature de la photo de la prise) restent sur votre téléphone, sans synchronisation. Si vous gardez la photo, elle reste dans Photos/Galerie et le carnet note seulement son identifiant pour l’afficher ; sur iPhone, l’accès à vos photos est demandé la première fois que vous ouvrez une prise photographiée, et vous pouvez le refuser (la miniature s’affiche alors). La reconnaissance photo s’effectue sur votre téléphone, sans envoyer la photo pour l’analyse. Sans votre accord, River’Sense ne reçoit aucune image."
+      },
+      {
+        "heading": true,
+        "text": "Photos de vos prises (avec votre accord)"
+      },
+      {
+        "heading": false,
+        "text": "Après l’enregistrement d’une prise photographiée, si vous n’avez pas encore répondu, l’application vous demande si vous acceptez de partager les photos de vos prises pour concevoir et améliorer la reconnaissance des poissons de River’Sense. Cet accord est réservé aux personnes de 18 ans ou plus, auteurs de leurs photos, et passe par la licence de contribution (Paramètres › Application). Il est facultatif : sans lui, vous utilisez le carnet normalement et rien n’est envoyé. Si vous répondez « Pas maintenant », la question revient au plus tôt 30 jours plus tard."
+      },
+      {
+        "heading": false,
+        "text": "Seules les photos prises avec l’appareil photo de l’application peuvent être partagées, et toutes ne sont pas conservées. Données envoyées : la photo réduite (1024 pixels au plus) et réencodée sur votre téléphone, dont la position GPS et les informations de l’appareil sont retirées, puis à nouveau sur le serveur ; l’espèce enregistrée ; les espèces proposées par la reconnaissance et sa version, lorsqu’elle sera disponible ; la date de la prise (sans l’heure). Votre installation est représentée par un identifiant aléatoire, conservé dans le stockage sécurisé du téléphone, sans nom, adresse e-mail, compte ni adresse IP enregistrée. Évitez de photographier des personnes ou des plaques d’immatriculation. Sans réseau, la photo réduite attend sur le téléphone (20 photos et 7 jours au plus) et part dès que le réseau revient."
+      },
+      {
+        "heading": false,
+        "text": "Finalité : vérifier l’espèce enregistrée, entraîner la reconnaissance de River’Sense et mesurer sa qualité. River’Sense est une application commerciale : la reconnaissance améliorée grâce à vos photos fait partie de l’application vendue. Vos photos ne sont jamais vendues, publiées ni transmises à d’autres sociétés que nos prestataires techniques cités ici. Base légale : votre consentement. Les photos sont stockées dans un espace privé chez notre hébergeur (Supabase), limitées en nombre par jour et par espèce : si une espèce a déjà assez de photos, la vôtre est refusée et rien n’est conservé. Une photo non vérifiée est supprimée au bout de 14 jours ; une photo rejetée est supprimée aussitôt ; une photo validée est gardée au plus 2 ans après sa validation, pour entraîner et évaluer les versions successives de la reconnaissance. Environ une photo validée sur quatre ne sert jamais à entraîner : elle sert seulement à mesurer la qualité de la reconnaissance. Les photos envoyées avec un accord antérieur au 23 novembre 2026 gardent les durées annoncées alors (supprimées dès qu’une version de la reconnaissance entraînée avec elles est publiée, et au plus tard 6 mois après leur validation, 12 mois pour celles qui servent seulement à mesurer). Pour ces traitements, une copie de la photo validée, avec seulement l’espèce validée (ni identifiant, ni date), est placée dans l’espace de calcul de River’Sense (Google Drive et Google Colab) et supprimée en même temps que la photo. Les informations sans photo (espèce, décision, identifiant aléatoire) servent à repérer les envois abusifs et sont effacées 6 mois après la décision."
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez retirer votre accord à tout moment dans Paramètres › Autorisations et consentements : les photos en attente sur le téléphone et toutes les photos envoyées depuis ce téléphone sont alors supprimées. Si vous désinstallez l’application avant de retirer votre accord, elle ne peut plus les retrouver : écrivez-nous pour en demander la suppression. Si les conditions d’envoi changent, votre accord est demandé de nouveau ; tant que vous ne l’avez pas donné, aucune nouvelle photo n’est envoyée, et les photos déjà envoyées restent régies par l’accord que vous aviez donné : vous pouvez les faire supprimer dans Paramètres › Autorisations et consentements."
+      },
+      {
+        "heading": true,
+        "text": "Fishy (prises publiées)"
+      },
+      {
+        "heading": false,
+        "text": "Rien n’est publié sans votre geste. Une prise publiée sur Fishy envoie la photo réduite (sans position ni informations de l’appareil), l’espèce, la taille, l’heure de la prise, la rivière et la commune les plus proches, des coordonnées arrondies à environ 2 km et les conditions de rivière et de météo de ce moment. Pour trouver la rivière, la position de la prise est transmise au serveur sans être enregistrée. La publication est visible par tous pendant 24 heures, puis la photo et ses informations sont supprimées ; vous pouvez la retirer avant depuis le carnet. Vous pouvez aussi retirer votre acceptation des conditions dans Paramètres › Autorisations et consentements : vos publications en cours sont alors retirées aussitôt, et votre total de Fishy reçus est gardé."
+      },
+      {
+        "heading": false,
+        "text": "Sans compte : un identifiant aléatoire de l’appareil est créé à la première ouverture de Fishy et gardé dans le stockage sécurisé du téléphone ; le serveur n’en garde qu’une empreinte, avec la date d’acceptation des conditions, vos totaux de Fishy reçus, vos signalements (6 mois) et les pêcheurs que vous avez choisi de ne plus voir (sans que vous connaissiez leur identifiant ; effacés avec l’appareil). Les Fishy donnés sont anonymes. Le filtre « Autour de moi » (Premium) envoie votre position arrondie à environ 2 km pour chaque recherche, sans l’enregistrer. Votre adresse IP ne sert qu’à limiter les abus, sous forme d’empreinte. Les informations d’un appareil inactif depuis 12 mois sont supprimées."
+      },
+      {
+        "heading": true,
+        "text": "Lieu et géolocalisation"
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez choisir manuellement un lieu et une rivière. Si vous autorisez la géolocalisation et lancez une recherche, vos coordonnées et leur précision sont transmises au serveur pour proposer des rivières proches. Le couple lieu/rivière choisi est enregistré sur votre appareil. Lorsqu’une prise a un lieu (position GPS ou point placé sur la carte), ce lieu et sa précision sont transmis au serveur, sans être enregistrés, pour trouver la rivière du catalogue la plus proche ; seuls le nom et le code de cette rivière sont gardés avec la prise, sur votre téléphone. Vous pouvez retirer l’autorisation dans les réglages de votre appareil."
+      },
+      {
+        "heading": true,
+        "text": "Demandes d’ajout de rivière"
+      },
+      {
+        "heading": false,
+        "text": "La demande contient le nom de la rivière, la commune, le département et un identifiant technique utilisé pour traiter la demande et limiter les abus. Le formulaire fonctionne sans nom ni adresse e-mail. La demande est mise en file d’attente avant traitement. Si une rivière est ajoutée, sa fiche reste au catalogue."
+      },
+      {
+        "heading": true,
+        "text": "Assistance"
+      },
+      {
+        "heading": false,
+        "text": "Si vous nous contactez, nous utilisons votre adresse e-mail, votre message et les pièces jointes que vous choisissez de transmettre pour traiter votre demande. Nous conservons les échanges et leurs pièces jointes pendant six mois après la clôture. Lorsqu’un litige ou une obligation légale le justifie, les seuls éléments nécessaires sont conservés séparément pendant la durée applicable."
+      },
+      {
+        "heading": true,
+        "text": "Achats et publicités"
+      },
+      {
+        "heading": false,
+        "text": "Les achats réels et les publicités ne sont pas activés dans cette version. Pour l’offre de lancement, les paiements passeront par l’App Store ou Google Play et les annonces par Google AdMob, sans ciblage comportemental."
+      },
+      {
+        "heading": true,
+        "text": "Connexions"
+      },
+      {
+        "heading": false,
+        "text": "Pour fournir les données demandées, l’application communique avec son serveur. Ces échanges impliquent des informations techniques, dont votre adresse IP. Pour limiter les abus, le serveur compte les demandes par appareil à partir d’une empreinte non réversible de cette adresse, effacée au plus tard après un jour ; l’adresse elle-même n’est pas conservée. Seule exception : l’empreinte jointe à un signalement Fishy est gardée avec lui (6 mois), pour qu’une même adresse ne compte qu’une fois."
+      },
+      {
+        "heading": true,
+        "text": "Mesure de fréquentation"
+      },
+      {
+        "heading": false,
+        "text": "Pour connaître le nombre d’appareils actifs, l’application envoie au serveur au plus un message par jour, à son ouverture ou quand vous y revenez. Il ne contient aucun identifiant, aucune position et rien sur votre utilisation : il indique seulement s’il s’agit de la première ouverture du mois. Le téléphone garde la date du dernier message ; le serveur ne conserve que des totaux par jour."
+      },
+      {
+        "heading": true,
+        "text": "Prestataires et transferts"
+      },
+      {
+        "heading": false,
+        "text": "Nos prestataires techniques traitent ces données pour notre compte uniquement : Lovable (hébergement du serveur de l’application, Suède et États-Unis), Supabase (serveur et base de données, données stockées à Paris) et Google (Google Drive et Google Colab, pour l’entraînement de la reconnaissance à partir des photos que vous avez accepté de partager). Pour afficher les cartes, votre téléphone télécharge directement les fonds de carte et les limites des communes auprès de l’IGN (Géoplateforme), et le centre des communes auprès de l’API Découpage administratif de l’État : ces services publics français reçoivent, comme tout site web, votre adresse IP et la zone de carte affichée, sans autre information. Lorsqu’un prestataire peut accéder aux données depuis un pays hors de l’Union européenne, notamment les États-Unis, le transfert est encadré par les clauses contractuelles types de la Commission européenne."
+      },
+      {
+        "heading": true,
+        "text": "Vos droits"
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez demander l’accès, la rectification ou l’effacement de vos données, ainsi que la limitation du traitement. Selon le traitement, vous pouvez aussi vous y opposer, demander la portabilité de vos données ou retirer votre consentement. Écrivez à riversense-mobile@orange.fr pour exercer ces droits. Vous pouvez également adresser une réclamation à la CNIL."
+      }
+    ]
+  },
+  {
+    "title": "Licence de contribution des photos",
+    "blocks": [
+      {
+        "heading": true,
+        "text": "Licence de contribution de photos — version 1, du 24 novembre 2026"
+      },
+      {
+        "heading": false,
+        "text": "1. Objet. Vous partagez avec River’Sense des photos de vos prises, prises avec l’application. Cette licence fixe ce que River’Sense peut en faire."
+      },
+      {
+        "heading": false,
+        "text": "2. Vos garanties. Vous déclarez avoir 18 ans ou plus, être l’auteur de chaque photo partagée et avoir l’accord des personnes qui y sont reconnaissables."
+      },
+      {
+        "heading": false,
+        "text": "3. Droits accordés. Vous accordez à River’Sense, pour chaque photo partagée, le droit de la reproduire et de la conserver ; de l’adapter (recadrer, redimensionner, flouter, convertir) ; de l’utiliser pour entraîner, évaluer et améliorer des modèles d’intelligence artificielle de reconnaissance ; d’exploiter ces modèles et leurs résultats, y compris commercialement, dans River’Sense et ses services."
+      },
+      {
+        "heading": false,
+        "text": "4. Étendue. Cette licence est gratuite, non exclusive, valable dans le monde entier, pour toute la durée des droits d’auteur. Vous restez propriétaire de vos photos et libre de les utiliser ailleurs."
+      },
+      {
+        "heading": false,
+        "text": "5. Ce que River’Sense ne fera pas. Vos photos ne sont ni publiées, ni affichées, ni vendues, ni transmises à des tiers, hormis les prestataires techniques d’hébergement et de calcul. Votre nom n’est pas associé aux photos. River’Sense peut ne pas conserver certaines photos."
+      },
+      {
+        "heading": false,
+        "text": "6. Arrêt. Vous pouvez arrêter le partage à tout moment dans Paramètres › Autorisations et consentements. Vos photos envoyées sont alors supprimées et ne servent plus aux entraînements futurs. Les modèles déjà entraînés avant l’arrêt restent utilisables et exploitables : un modèle ne contient pas vos photos et ne peut pas les « désapprendre »."
+      },
+      {
+        "heading": false,
+        "text": "7. Durée de conservation. Une photo est supprimée au plus tard 2 ans après sa validation, ou aussitôt si elle est refusée."
+      },
+      {
+        "heading": false,
+        "text": "8. Données personnelles. Voir la confidentialité de River’Sense, dans Paramètres › Application."
+      },
+      {
+        "heading": false,
+        "text": "9. Changements. Si cette licence change, la nouvelle version vous est présentée et votre accord vous est redemandé. Les photos déjà partagées restent régies par la version que vous aviez acceptée."
+      },
+      {
+        "heading": false,
+        "text": "10. Droit applicable. Droit français."
+      }
+    ]
+  },
+  {
+    "title": "Stockage et publicités",
+    "blocks": [
+      {
+        "heading": true,
+        "text": "Ce qui reste sur l’appareil"
+      },
+      {
+        "heading": false,
+        "text": "River’Sense stocke localement vos préférences, le lieu choisi, vos lieux favoris, les dernières conditions affichées (pour les revoir sans réseau), votre carnet avec la miniature de chaque photo de prise, l’identifiant et l’acceptation des conditions de Fishy si vous l’utilisez et, si vous avez accepté de partager vos photos, votre accord, son identifiant aléatoire et les photos réduites en attente d’envoi, ainsi que l’identifiant technique de vos demandes d’ajout de rivière. Les modèles de reconnaissance des poissons sont intégrés à l’application et fonctionnent sans connexion. Les photos gardées dans la galerie sont gérées par votre téléphone : supprimer une prise ne les supprime pas."
+      },
+      {
+        "heading": true,
+        "text": "Effacer le stockage"
+      },
+      {
+        "heading": false,
+        "text": "Vous pouvez effacer les données de l’application dans les réglages de votre appareil. Cette action peut supprimer définitivement le carnet, les photos conservées par River’Sense et les préférences. L’abonnement reste géré par le store."
+      },
+      {
+        "heading": true,
+        "text": "Publicités au lancement"
+      },
+      {
+        "heading": false,
+        "text": "L’offre gratuite prévoit un bandeau sous la météo et au maximum une annonce plein écran toutes les quatre ouvertures comptabilisées. Si AdMob ne fournit pas d’annonce compatible avec vos choix, River’Sense peut afficher une promotion pour Premium. Premium retire ces deux types d’annonces."
+      },
+      {
+        "heading": true,
+        "text": "Choix publicitaires au lancement"
+      },
+      {
+        "heading": false,
+        "text": "Vous pourrez modifier ou retirer votre consentement aux traceurs. En cas de refus, seules les annonces compatibles avec ce choix pourront être diffusées."
+      }
+    ]
+  },
+  {
+    "title": "Mentions légales",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "Éditeur · Yann Charlassier, entrepreneur individuel (EI), sous le nom commercial River’Sense"
+      },
+      {
+        "heading": false,
+        "text": "Adresse professionnelle · 24 rue du Canton, 16130 Gensac-la-Pallue, France"
+      },
+      {
+        "heading": false,
+        "text": "Contact · riversense-mobile@orange.fr · 06 72 75 74 84"
+      },
+      {
+        "heading": false,
+        "text": "Directeur de la publication · Yann Charlassier"
+      }
+    ]
+  },
+  {
+    "title": "Sources et licences",
+    "blocks": [
+      {
+        "heading": false,
+        "text": "Météo · Open-Meteo · données sous licence CC BY 4.0"
+      },
+      {
+        "heading": false,
+        "text": "Hydrologie · Hub’Eau / Eaufrance · Licence Ouverte 2.0"
+      },
+      {
+        "heading": false,
+        "text": "Tracés des cours d’eau · IGN, BD TOPO® · Licence Ouverte 2.0"
+      },
+      {
+        "heading": false,
+        "text": "Cartographie · © IGN / Géoplateforme",
+        "url": "https://cartes.gouv.fr/"
+      },
+      {
+        "heading": false,
+        "text": "Photo aérienne · IGN, BD ORTHO® · Licence Ouverte 2.0",
+        "url": "https://www.data.gouv.fr/datasets/bd-ortho-r"
+      },
+      {
+        "heading": false,
+        "text": "Noms de lieux · IGN, BD TOPO® · Licence Ouverte 2.0",
+        "url": "https://cartes.gouv.fr/rechercher-une-donnee/dataset/IGNF_BD-TOPO"
+      },
+      {
+        "heading": false,
+        "text": "Villes repères · API Découpage administratif",
+        "url": "https://www.data.gouv.fr/dataservices/api-decoupage-administratif-api-geo"
+      },
+      {
+        "heading": false,
+        "text": "Polices · Inter Tight et Bricolage Grotesque"
+      }
+    ]
+  }
+]
